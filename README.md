@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**Tianaah/Tianaah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Christiana 👋
 
-Here are some ideas to get you started:
+### Junior Frontend Developer | React & JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a junior frontend developer passionate about building responsive, user-friendly web applications and solving practical problems through technology.
+
+I have a background in Civil Engineering and transitioned into tech through frontend development training, hands-on projects and collaborative learning.
+
+### About Me
+
+- 🌱 Currently strengthening my JavaScript and React skills
+- 💻 Interested in frontend development and building web applications
+- 🤝 Open to junior developer roles, internships and collaborative projects
+- 🚀 Project: SolarSense AI
+
+### Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Git & GitHub
+- REST APIs
+- Vite
+
+### Featured Project
+
+**SolarSense AI**
+
+An AI-powered solar viability assessment platform designed to help African SMEs evaluate solar energy adoption.
+
+- Frontend: React, JavaScript
+- Team capstone project
+- [Live application](https://solarsense-app.vercel.app)
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/christiana-akogwu-240123252)
+- [GitHub](https://github.com/Tianaah)
